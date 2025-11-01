@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Caos Digital - Portafolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto+Mono:wght@400;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav>
+      <div id="logo" class="logo glitch" data-text="CAOS DIGITAL">CAOS DIGITAL</div>
+      <button class="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-list">
+        <li><a href="#" class="nav-link" data-target="hero">Home</a></li>
+        <li><a href="#" class="nav-link" data-target="sobre-mi">Sobre Mí</a></li>
+        <li><a href="#" class="nav-link" data-target="portafolio">Portafolio</a></li>
+        <li><a href="#" class="nav-link" data-target="contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero section active">
+    <h1 class="glitch" data-text="CAOS DIGITAL">CAOS DIGITAL</h1>
+    <p class="subtitle">Creatividad, programación y caos cibernético.</p>
+    <a href="#" class="btn-glitch nav-link" data-target="portafolio">Explorar</a>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="sobre-mi" class="section sobre-mi">
+    <div class="sobre-mi-container">
+      <div class="sobre-mi-foto">
+        <img src="img/mi-foto.png" alt="Mi foto" loading="lazy" />
+      </div>
+      <div class="sobre-mi-texto">
+        <h2 class="titulo-glitch glitch" data-text="Sobre Mí">Sobre Mí</h2>
+        <p>Soy un apasionado por la programación, el diseño digital y la creación de experiencias únicas.</p>
+        <p>Mi enfoque combina creatividad, tecnología y un toque de caos para construir proyectos que trascienden lo común.</p>
+        <p>Con experiencia en desarrollo web, multimedia y sistemas, busco siempre romper las barreras de lo establecido.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTAFOLIO -->
+  <section id="portafolio" class="section">
+    <div class="portfolio-cover">
+      <h2 class="glitch" data-text="PORTAFOLIO">PORTAFOLIO</h2>
+      <p class="portfolio-desc">Aquí puedes explorar mis trabajos de Fotografía, Multimedia y Programación Web.</p>
+      <button id="explorar-btn" class="glitch-btn">Explorar Portafolio</button>
+    </div>
+
+    <div class="portfolio-content">
+      <!-- FOTOGRAFÍA -->
+      <div class="album fotografia-album">
+        <h3 class="sub-title glitch" data-text="FOTOGRAFÍA">FOTOGRAFÍA</h3>
+        <div class="fotografia-wrapper">
+          <!-- Carrusel 1 -->
+          <div class="carousel-container">
+            <div class="fotografia-track">
+              <div class="fotografia-item"><img src="img/_MG_0467.webp" alt=""></div>
+              <div class="fotografia-item"><img src="img/_MG_0474.webp" alt=""></div>
+              <div class="fotografia-item"><img src="img/_MG_0475.webp" alt=""></div>
+              <div class="fotografia-item"><img src="img/_MG_0503.webp" alt=""></div>
+              <div class="fotografia-item"><img src="img/_MG_0508.webp" alt=""></div>
+            </div>
+          </div>
+
+          <!-- Carrusel 2 -->
+          <div class="carousel-container">
+            <div class="fotografia-track">
+              <div class="fotografia-item"><img src="img/_MG_0667.webp" alt=""></div>
+              <div class="fotografia-item"><img src="img/_MG_0669.webp" alt=""></div>
+              <div class="fotografia-item"><img src="img/_MG_0676.webp" alt=""></div>
+              <div class="fotografia-item"><img src="img/_MG_0693.webp" alt=""></div>
+              <div class="fotografia-item"><img src="img/_MG_0691.webp" alt=""></div>
+            </div>
+          </div>
+
+          <!-- Carrusel 3 - Instagram Mockup -->
+          <div class="carousel-container">
+            <div class="fotografia-track">
+              <div class="fotografia-item"><img src="img/MDN0-10.webp" alt=""></div>
+              <div class="fotografia-item"><img src="img/MTV0.webp" alt=""></div>
+              <div class="fotografia-item"><img src="img/MTV3.webp" alt=""></div>
+              <div class="fotografia-item"><img src="img/RCP-02.webp" alt=""></div>
+              <div class="fotografia-item"><img src="img/RCP-02.webp" alt=""></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MULTIMEDIA -->
+      <div class="album multimedia-album">
+        <h3 class="sub-title glitch" data-text="MULTIMEDIA">MULTIMEDIA</h3>
+        <div class="multimedia-wrapper">
+
+          <!-- Video tipo Instagram -->
+          <div class="multimedia-item instagram-video">
+            <video src="video/Video Pauta.mp4" muted loop poster="img/Miniatura 3.webp"></video>
+            <div class="instagram-frame">
+              <div class="top-bar">
+                <div class="circle"></div>
+                <div class="circle"></div>
+                <div class="circle"></div>
+              </div>
+              <div class="username">@Trejox159</div>
+              <div class="caption">Mi publicación de prueba en formato Instagram.</div>
+            </div>
+          </div>
+
+          <!-- Video normal 2 -->
+          <div class="multimedia-item">
+            <video src="video/Video de WhatsApp 2025-06-06 a las 17.42.27_cfd45130.mp4" muted loop poster="img/Miniatura.webp"></video>
+          </div>
+
+          <!-- Video normal 3 -->
+          <div class="multimedia-item">
+            <video src="video/Video de WhatsApp 2025-09-06 a las 09.36.14_929675d2.mp4" muted loop poster="img/Miniatura 2.webp"></video>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PROGRAMACIÓN WEB -->
+      <div class="album web-album">
+        <h3 class="sub-title glitch" data-text="PROGRAMACIÓN WEB">PROGRAMACIÓN WEB</h3>
+        <div class="web-cards">
+          <div class="web-card">
+            <div class="card-inner">
+              <div class="card-front">
+                <img src="https://picsum.photos/300/200?random=13" alt="Miniatura Web 1">
+              </div>
+              <div class="card-back">
+                <a href="https://example.com" target="_blank">Visitar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="web-card">
+            <div class="card-inner">
+              <div class="card-front">
+                <img src="https://picsum.photos/300/200?random=14" alt="Miniatura Web 2">
+              </div>
+              <div class="card-back">
+                <a href="https://example.com" target="_blank">Visitar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="web-card">
+            <div class="card-inner">
+              <div class="card-front">
+                <img src="https://picsum.photos/300/200?random=15" alt="Miniatura Web 3">
+              </div>
+              <div class="card-back">
+                <a href="https://example.com" target="_blank">Visitar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section">
+    <h2 class="glitch" data-text="CONTACTO">CONTACTO</h2>
+    <div class="social-cards">
+      <div class="social-card twitter">
+        <div class="card-inner">
+          <div class="card-front">
+            <i class="fab fa-twitter"></i>
+            <p>Twitter</p>
+          </div>
+          <div class="card-back" data-user="@Trejox159">
+            <a href="https://x.com/Trejox159" target="_blank"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="social-card instagram">
+        <div class="card-inner">
+          <div class="card-front">
+            <i class="fab fa-instagram"></i>
+            <p>Instagram</p>
+          </div>
+          <div class="card-back" data-user="@Trejox159">
+            <a href="https://instagram.com/Trejox159" target="_blank"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="social-card linkedin">
+        <div class="card-inner">
+          <div class="card-front">
+            <i class="fab fa-linkedin"></i>
+            <p>LinkedIn</p>
+          </div>
+          <div class="card-back" data-user="@Trejox159">
+            <a href="https://linkedin.com/in/trejox159" target="_blank"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="social-card github">
+        <div class="card-inner">
+          <div class="card-front">
+            <i class="fab fa-github"></i>
+            <p>GitHub</p>
+          </div>
+          <div class="card-back" data-user="@Trejox159">
+            <a href="https://github.com/Trejox159" target="_blank"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
